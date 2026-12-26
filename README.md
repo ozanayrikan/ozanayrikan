@@ -2,6 +2,8 @@
 
 I'm an AI & Backend Engineer at DataBeeg. I spend most of my time on LLM systems that run entirely on our own servers, and on the backend that keeps them working. I like taking a model past the demo stage and into something people use every day. Outside work I build small tools for problems that annoy me, and I put some of them here as open source.
 
+My RAG setup combines dense vectors and BM25 in Qdrant, then reranks the results before the model sees them. I work with open models: Qwen for generation, Qwen3-Embedding and BGE-M3 for embeddings, Qwen3-Reranker for reranking, and Gemma as a second judge in evals.
+
 Feel free to reach out if you want to talk about LLMs, backend, or anything in between.
 
 ## Languages and tools
@@ -9,6 +11,7 @@ Feel free to reach out if you want to talk about LLMs, backend, or anything in b
 <p>
   <img src="https://cdn.simpleicons.org/vllm" height="36" alt="vLLM" title="vLLM">&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/qwen" height="36" alt="Qwen" title="Qwen">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/gemma-color.svg" width="36" height="36" alt="Gemma" title="Gemma">&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/pytorch" height="36" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/huggingface" height="36" alt="Hugging Face" title="Hugging Face">&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/ollama/000000/ffffff" height="36" alt="Ollama" title="Ollama">&nbsp;&nbsp;
