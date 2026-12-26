@@ -1,37 +1,30 @@
-<div align="center">
-    <img src="https://media.giphy.com/media/ViwDbau66WyWs/giphy.gif">
- 
-</div>
+# Ozan Ayrıkan
 
-<h1 align="center">
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com/?lines=This+is+Ozan+Ayrıkan....;Nice+to+meet+you!&center=true&size=30">
-    </a>
-</h1>
+I'm an AI & Backend Engineer at DataBeeg. I spend most of my time on LLM systems that run entirely on our own servers, and on the backend that keeps them working. I like taking a model past the demo stage and into something people use every day. Outside work I build small tools for problems that annoy me, and I put some of them here as open source.
 
-<p align="center">
-    Hi, I'm Ozan AYRIKAN, Full Stack Developer & Software Engineer from Turkey 👋
-    <br>
-    <br>
-    🔬 I'm currently studying for degree in Manisa Celal Bayar University
-    <br>
-    💻 I love writing code and learn anythings about it
-    <br>
-    📚 I’m currently learning Full Stack Development
-    <br>
-    📫 How to reach me: 
-    <code><a href="https://www.linkedin.com/in/ozanayrikan/"><img height="25" src="https://raw.githubusercontent.com/PrinceCorwin/Useful-tech-icons/main/images/linkedin.png" alt="LinkedIn" title="LinkedIn" /></a></code>
-    <code><a href="mailto:ozanayrikan@gmail.com"><img href="mailto:ozanayrikan@gmail.com" height="25" src="https://cdn-icons-png.flaticon.com/512/281/281769.png" alt="Mail" title="Mail" /></a></code>
+Feel free to reach out if you want to talk about LLMs, backend, or anything in between.
+
+## Languages and tools
+
+<p>
+  <img src="https://cdn.simpleicons.org/vllm" height="36" alt="vLLM" title="vLLM">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/qwen" height="36" alt="Qwen" title="Qwen">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pytorch" height="36" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/huggingface" height="36" alt="Hugging Face" title="Hugging Face">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/ollama/000000/ffffff" height="36" alt="Ollama" title="Ollama">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/qdrant" height="36" alt="Qdrant" title="Qdrant">
 </p>
-  
-<br/>
-  
-<h2 align="center">🔨 Languages & Frameworks & Tools & Abilities 🔨</h2>
-<br>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=javascript,python,django,express,sequelize,vue,nuxtjs,postgres,mongodb,bootstrap,git,selenium,arduino,wordpress,cs" />
-  </a>
+<p>
+  <img src="https://cdn.simpleicons.org/python" height="36" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/django/092E20/44B78B" height="36" alt="Django" title="Django">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/fastapi" height="36" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/celery" height="36" alt="Celery" title="Celery">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql" height="36" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mongodb" height="36" alt="MongoDB" title="MongoDB">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/redis" height="36" alt="Redis" title="Redis">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker" height="36" alt="Docker" title="Docker">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs" height="36" alt="Node.js" title="Node.js">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/vuedotjs" height="36" alt="Vue" title="Vue">
 </p>
-  
-  
+
+You can find me on [LinkedIn](https://www.linkedin.com/in/ozanayrikan/) or by [email](mailto:ozanayrikan@gmail.com).
